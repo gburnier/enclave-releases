@@ -1,0 +1,333 @@
+{
+  "version": 2,
+  "updated": "2026-06-07",
+  "ollama": [
+    {
+      "id": "llama3.2:1b", "displayName": "Llama 3.2 1B", "size": "~1 GB",
+      "description": "Fastest · great for quick tasks",
+      "arch": { "paramsB": 1.24, "bpw": 4.85, "layers": 16, "kvHeads": 8, "headDim": 64, "hiddenDim": 2048 }
+    },
+    {
+      "id": "llama3.2:3b", "displayName": "Llama 3.2 3B", "size": "~2 GB",
+      "description": "Fast · solid everyday assistant",
+      "arch": { "paramsB": 3.21, "bpw": 4.85, "layers": 28, "kvHeads": 8, "headDim": 128, "hiddenDim": 3072 }
+    },
+    {
+      "id": "llama3.1:8b", "displayName": "Llama 3.1 8B", "size": "~5 GB",
+      "description": "Balanced · strong reasoning",
+      "arch": { "paramsB": 8.03, "bpw": 4.85, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "mistral:7b", "displayName": "Mistral 7B", "size": "~4 GB",
+      "description": "Efficient · great instruction following",
+      "arch": { "paramsB": 7.24, "bpw": 4.85, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "qwen3:0.6b", "displayName": "Qwen 3 0.6B", "size": "~0.5 GB",
+      "description": "Smallest Qwen3 · ultra-fast with thinking mode",
+      "arch": { "paramsB": 0.6, "bpw": 4.85, "layers": 28, "kvHeads": 8, "headDim": 64, "hiddenDim": 1024 }
+    },
+    {
+      "id": "qwen3:1.7b", "displayName": "Qwen 3 1.7B", "size": "~1.1 GB",
+      "description": "Compact Qwen3 · fast with thinking mode",
+      "arch": { "paramsB": 1.7, "bpw": 4.85, "layers": 28, "kvHeads": 8, "headDim": 128, "hiddenDim": 2048 }
+    },
+    {
+      "id": "qwen3:4b", "displayName": "Qwen 3 4B", "size": "~2.6 GB",
+      "description": "Efficient Qwen3 · great balance of speed and quality",
+      "arch": { "paramsB": 4.0, "bpw": 4.85, "layers": 36, "kvHeads": 8, "headDim": 128, "hiddenDim": 2560 }
+    },
+    {
+      "id": "qwen3:8b", "displayName": "Qwen 3 8B", "size": "~5.2 GB",
+      "description": "Strong multilingual · reasoning-optimised",
+      "arch": { "paramsB": 8.0, "bpw": 4.85, "layers": 36, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "qwen3:14b", "displayName": "Qwen 3 14B", "size": "~9.3 GB",
+      "description": "High capability Qwen3 with thinking mode",
+      "arch": { "paramsB": 14.7, "bpw": 4.85, "layers": 40, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "qwen3:30b-a3b", "displayName": "Qwen 3 30B-A3B", "size": "~19 GB",
+      "description": "MoE model · 30B params, only 3B active · very efficient",
+      "arch": { "paramsB": 30.5, "bpw": 4.85, "layers": 48, "kvHeads": 4, "headDim": 128, "hiddenDim": 2048 }
+    },
+    {
+      "id": "qwen3:32b", "displayName": "Qwen 3 32B", "size": "~20 GB",
+      "description": "Top Qwen3 dense model · near-frontier quality",
+      "arch": { "paramsB": 32.5, "bpw": 4.85, "layers": 64, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "qwen2.5:7b", "displayName": "Qwen 2.5 7B", "size": "~5 GB",
+      "description": "Strong multilingual capabilities",
+      "arch": { "paramsB": 7.62, "bpw": 4.85, "layers": 28, "kvHeads": 4, "headDim": 128, "hiddenDim": 3584 }
+    },
+    {
+      "id": "deepseek-r1:8b", "displayName": "DeepSeek R1 8B", "size": "~5 GB",
+      "description": "Chain-of-thought reasoning",
+      "arch": { "paramsB": 8.03, "bpw": 4.85, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "deepseek-r1:14b", "displayName": "DeepSeek R1 14B", "size": "~9 GB",
+      "description": "Strong reasoning · distilled from R1",
+      "arch": { "paramsB": 14.7, "bpw": 4.85, "layers": 48, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "phi4:14b", "displayName": "Phi-4 14B", "size": "~9 GB",
+      "description": "Microsoft's frontier small model",
+      "arch": { "paramsB": 14.7, "bpw": 4.85, "layers": 40, "kvHeads": 10, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "gemma2:9b", "displayName": "Gemma 2 9B", "size": "~6 GB",
+      "description": "Google · efficient and capable",
+      "arch": { "paramsB": 9.24, "bpw": 4.85, "layers": 42, "kvHeads": 8, "headDim": 256, "hiddenDim": 3584 }
+    },
+    {
+      "id": "gemma3:4b", "displayName": "Gemma 3 4B", "size": "~3.3 GB",
+      "description": "Google's latest · vision + text",
+      "arch": { "paramsB": 4.3, "bpw": 4.85, "layers": 34, "kvHeads": 4, "headDim": 256, "hiddenDim": 2560 }
+    },
+    {
+      "id": "gemma3:12b", "displayName": "Gemma 3 12B", "size": "~8 GB",
+      "description": "Google's latest · strong reasoning",
+      "arch": { "paramsB": 12.0, "bpw": 4.85, "layers": 40, "kvHeads": 4, "headDim": 256, "hiddenDim": 3072 }
+    },
+    {
+      "id": "gemma2:27b", "displayName": "Gemma 2 27B", "size": "~16 GB",
+      "description": "Google Gemma 2 · capable and well-tested",
+      "arch": { "paramsB": 27.4, "bpw": 4.85, "layers": 46, "kvHeads": 16, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "gemma3:27b", "displayName": "Gemma 3 27B", "size": "~17 GB",
+      "description": "Google's flagship open model · vision + 128K context",
+      "arch": { "paramsB": 27.4, "bpw": 4.85, "layers": 46, "kvHeads": 16, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "gemma4:e2b", "displayName": "Gemma 4 E2B", "size": "~4 GB",
+      "description": "Google Gemma 4 edge · vision + text · 128K context",
+      "arch": { "paramsB": 3.6, "bpw": 4.85, "layers": 35, "kvHeads": 1, "headDim": 256, "hiddenDim": 1536 }
+    },
+    {
+      "id": "gemma4:12b", "displayName": "Gemma 4 12B", "size": "~8 GB",
+      "description": "Google Gemma 4 · strong reasoning · 256K context",
+      "arch": { "paramsB": 11.95, "bpw": 4.85, "layers": 48, "kvHeads": 8, "headDim": 256, "hiddenDim": 3840 }
+    },
+    {
+      "id": "gemma4:26b", "displayName": "Gemma 4 26B", "size": "~18 GB",
+      "description": "Google Gemma 4 MoE · 4B active params · 256K context",
+      "arch": { "paramsB": 26.0, "bpw": 4.85, "layers": 30, "kvHeads": 8, "headDim": 256, "hiddenDim": 2816 }
+    },
+    {
+      "id": "llama3.3:70b", "displayName": "Llama 3.3 70B", "size": "~43 GB",
+      "description": "Meta's latest Llama · top instruction following",
+      "arch": { "paramsB": 70.0, "bpw": 4.85, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    },
+    {
+      "id": "llama4:scout", "displayName": "Llama 4 Scout", "size": "~67 GB",
+      "description": "Meta Llama 4 MoE · multimodal · 10M context",
+      "arch": { "paramsB": 109.0, "bpw": 4.85, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    },
+    {
+      "id": "mistral-small3.2:24b", "displayName": "Mistral Small 3.2 24B", "size": "~15 GB",
+      "description": "Mistral's best small model · vision + tool use",
+      "arch": { "paramsB": 24.0, "bpw": 4.85, "layers": 40, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "phi4-mini:3.8b", "displayName": "Phi-4 Mini 3.8B", "size": "~2.5 GB",
+      "description": "Microsoft · strong reasoning in 4 GB",
+      "arch": { "paramsB": 3.8, "bpw": 4.85, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 3072 }
+    },
+    {
+      "id": "deepseek-r1:32b", "displayName": "DeepSeek R1 32B", "size": "~20 GB",
+      "description": "Chain-of-thought reasoning · distilled from R1",
+      "arch": { "paramsB": 32.5, "bpw": 4.85, "layers": 64, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "deepseek-r1:70b", "displayName": "DeepSeek R1 70B", "size": "~43 GB",
+      "description": "Chain-of-thought reasoning · distilled from R1",
+      "arch": { "paramsB": 70.0, "bpw": 4.85, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    },
+    {
+      "id": "qwen2.5-coder:7b", "displayName": "Qwen 2.5 Coder 7B", "size": "~5 GB",
+      "description": "Code-specialist · beats CodeLlama at 7B scale",
+      "arch": { "paramsB": 7.6, "bpw": 4.85, "layers": 28, "kvHeads": 4, "headDim": 128, "hiddenDim": 3584 }
+    },
+    {
+      "id": "qwen2.5-coder:14b", "displayName": "Qwen 2.5 Coder 14B", "size": "~9 GB",
+      "description": "Code-specialist · strong mid-tier coding model",
+      "arch": { "paramsB": 14.8, "bpw": 4.85, "layers": 48, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "qwen2.5-coder:32b", "displayName": "Qwen 2.5 Coder 32B", "size": "~20 GB",
+      "description": "Code-specialist · near GPT-4o on coding benchmarks",
+      "arch": { "paramsB": 32.5, "bpw": 4.85, "layers": 64, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "qwen3-coder:30b", "displayName": "Qwen 3 Coder 30B", "size": "~19 GB",
+      "description": "Code MoE · 3B active · 256K context · agentic",
+      "arch": { "paramsB": 30.5, "bpw": 4.85, "layers": 48, "kvHeads": 4, "headDim": 128, "hiddenDim": 2048 }
+    },
+    {
+      "id": "kimi-dev-72b", "displayName": "Kimi Dev 72B", "size": "~44 GB",
+      "description": "Moonshot AI · top-tier coding model",
+      "arch": { "paramsB": 72.0, "bpw": 4.85, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    }
+  ],
+  "mlx": [
+    {
+      "id": "mlx-community/Qwen3-0.6B-4bit", "displayName": "Qwen 3 0.6B", "size": "~0.4 GB",
+      "description": "Smallest Qwen3 · ultra-fast with thinking mode",
+      "arch": { "paramsB": 0.6, "bpw": 4.2, "layers": 28, "kvHeads": 8, "headDim": 64, "hiddenDim": 1024 }
+    },
+    {
+      "id": "mlx-community/Qwen3-1.7B-4bit", "displayName": "Qwen 3 1.7B", "size": "~1 GB",
+      "description": "Compact Qwen3 · fast with thinking mode",
+      "arch": { "paramsB": 1.7, "bpw": 4.2, "layers": 28, "kvHeads": 8, "headDim": 128, "hiddenDim": 2048 }
+    },
+    {
+      "id": "mlx-community/Qwen3-4B-4bit", "displayName": "Qwen 3 4B", "size": "~2.5 GB",
+      "description": "Efficient Qwen3 · great balance of speed and quality",
+      "arch": { "paramsB": 4.0, "bpw": 4.2, "layers": 36, "kvHeads": 8, "headDim": 128, "hiddenDim": 2560 }
+    },
+    {
+      "id": "mlx-community/Qwen3-8B-4bit", "displayName": "Qwen 3 8B", "size": "~4.8 GB",
+      "description": "Strong multilingual · reasoning-optimised",
+      "arch": { "paramsB": 8.0, "bpw": 4.2, "layers": 36, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "mlx-community/Qwen3-14B-4bit", "displayName": "Qwen 3 14B", "size": "~8.5 GB",
+      "description": "High capability Qwen3 with thinking mode",
+      "arch": { "paramsB": 14.7, "bpw": 4.2, "layers": 40, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "mlx-community/Qwen3-32B-4bit", "displayName": "Qwen 3 32B", "size": "~19 GB",
+      "description": "Top Qwen3 dense model · near-frontier quality",
+      "arch": { "paramsB": 32.5, "bpw": 4.2, "layers": 64, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "mlx-community/Llama-3.2-1B-Instruct-4bit", "displayName": "Llama 3.2 1B", "size": "~0.7 GB",
+      "description": "Ultra-fast on Apple Silicon",
+      "arch": { "paramsB": 1.24, "bpw": 4.2, "layers": 16, "kvHeads": 8, "headDim": 64, "hiddenDim": 2048 }
+    },
+    {
+      "id": "mlx-community/Llama-3.2-3B-Instruct-4bit", "displayName": "Llama 3.2 3B", "size": "~1.8 GB",
+      "description": "Fast and capable",
+      "arch": { "paramsB": 3.21, "bpw": 4.2, "layers": 28, "kvHeads": 8, "headDim": 128, "hiddenDim": 3072 }
+    },
+    {
+      "id": "mlx-community/Llama-3.1-8B-Instruct-4bit", "displayName": "Llama 3.1 8B", "size": "~4.5 GB",
+      "description": "Strong all-round model",
+      "arch": { "paramsB": 8.03, "bpw": 4.2, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "mlx-community/Mistral-7B-Instruct-v0.3-4bit", "displayName": "Mistral 7B", "size": "~4 GB",
+      "description": "Efficient · great instruction following",
+      "arch": { "paramsB": 7.24, "bpw": 4.2, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "mlx-community/Qwen2.5-7B-Instruct-4bit", "displayName": "Qwen 2.5 7B", "size": "~4.2 GB",
+      "description": "Strong multilingual",
+      "arch": { "paramsB": 7.62, "bpw": 4.2, "layers": 28, "kvHeads": 4, "headDim": 128, "hiddenDim": 3584 }
+    },
+    {
+      "id": "mlx-community/phi-4-4bit", "displayName": "Phi-4 14B", "size": "~7.8 GB",
+      "description": "Microsoft's frontier small model",
+      "arch": { "paramsB": 14.7, "bpw": 4.2, "layers": 40, "kvHeads": 10, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "mlx-community/gemma-3-4b-it-4bit", "displayName": "Gemma 3 4B", "size": "~2.6 GB",
+      "description": "Google's latest · vision + text",
+      "arch": { "paramsB": 4.3, "bpw": 4.2, "layers": 34, "kvHeads": 4, "headDim": 256, "hiddenDim": 2560 }
+    },
+    {
+      "id": "mlx-community/gemma-3-12b-it-4bit", "displayName": "Gemma 3 12B", "size": "~7.4 GB",
+      "description": "Google's latest · strong reasoning",
+      "arch": { "paramsB": 12.0, "bpw": 4.2, "layers": 40, "kvHeads": 4, "headDim": 256, "hiddenDim": 3072 }
+    },
+    {
+      "id": "mlx-community/gemma-2-27b-it-4bit", "displayName": "Gemma 2 27B", "size": "~15 GB",
+      "description": "Google Gemma 2 · capable and well-tested",
+      "arch": { "paramsB": 27.4, "bpw": 4.2, "layers": 46, "kvHeads": 16, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "mlx-community/gemma-3-27b-it-4bit", "displayName": "Gemma 3 27B", "size": "~16 GB",
+      "description": "Google's flagship open model · vision + 128K context",
+      "arch": { "paramsB": 27.4, "bpw": 4.2, "layers": 46, "kvHeads": 16, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "mlx-community/gemma-4-e2b-it-4bit", "displayName": "Gemma 4 E2B", "size": "~3.6 GB",
+      "description": "Google Gemma 4 edge · vision + text · 128K context",
+      "arch": { "paramsB": 3.6, "bpw": 4.2, "layers": 35, "kvHeads": 1, "headDim": 256, "hiddenDim": 1536 }
+    },
+    {
+      "id": "mlx-community/gemma-4-12B-it-4bit", "displayName": "Gemma 4 12B", "size": "~7 GB",
+      "description": "Google Gemma 4 · strong reasoning · 256K context",
+      "arch": { "paramsB": 11.95, "bpw": 4.2, "layers": 48, "kvHeads": 8, "headDim": 256, "hiddenDim": 3840 }
+    },
+    {
+      "id": "mlx-community/gemma-4-26B-A4B-it-OptiQ-4bit", "displayName": "Gemma 4 26B", "size": "~16 GB",
+      "description": "Google Gemma 4 MoE · 4B active params · 256K context",
+      "arch": { "paramsB": 26.0, "bpw": 4.2, "layers": 30, "kvHeads": 8, "headDim": 256, "hiddenDim": 2816 }
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Llama-8B-4bit", "displayName": "DeepSeek R1 8B", "size": "~4.9 GB",
+      "description": "Chain-of-thought reasoning",
+      "arch": { "paramsB": 8.03, "bpw": 4.2, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 4096 }
+    },
+    {
+      "id": "mlx-community/Llama-3.3-70B-Instruct-4bit", "displayName": "Llama 3.3 70B", "size": "~40 GB",
+      "description": "Meta's latest Llama · top instruction following",
+      "arch": { "paramsB": 70.0, "bpw": 4.2, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    },
+    {
+      "id": "mlx-community/Llama-4-Scout-17B-16E-Instruct-4bit", "displayName": "Llama 4 Scout", "size": "~58 GB",
+      "description": "Meta Llama 4 MoE · multimodal · 10M context",
+      "arch": { "paramsB": 109.0, "bpw": 4.2, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    },
+    {
+      "id": "mlx-community/Mistral-Small-3.2-24B-Instruct-2506-4bit", "displayName": "Mistral Small 3.2", "size": "~14 GB",
+      "description": "Mistral's best small model · vision + tool use",
+      "arch": { "paramsB": 24.0, "bpw": 4.2, "layers": 40, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "mlx-community/Phi-4-mini-instruct-4bit", "displayName": "Phi-4 Mini 3.8B", "size": "~2.3 GB",
+      "description": "Microsoft · strong reasoning in 4 GB",
+      "arch": { "paramsB": 3.8, "bpw": 4.2, "layers": 32, "kvHeads": 8, "headDim": 128, "hiddenDim": 3072 }
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Qwen-32B-MLX-4Bit", "displayName": "DeepSeek R1 32B", "size": "~18 GB",
+      "description": "Chain-of-thought reasoning · distilled from R1",
+      "arch": { "paramsB": 32.5, "bpw": 4.2, "layers": 64, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "mlx-community/DeepSeek-R1-Distill-Llama-70B-4bit", "displayName": "DeepSeek R1 70B", "size": "~37 GB",
+      "description": "Chain-of-thought reasoning · distilled from R1",
+      "arch": { "paramsB": 70.0, "bpw": 4.2, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-7B-Instruct-4bit", "displayName": "Qwen 2.5 Coder 7B", "size": "~4.5 GB",
+      "description": "Code-specialist · beats CodeLlama at 7B scale",
+      "arch": { "paramsB": 7.6, "bpw": 4.2, "layers": 28, "kvHeads": 4, "headDim": 128, "hiddenDim": 3584 }
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-14B-4bit", "displayName": "Qwen 2.5 Coder 14B", "size": "~8 GB",
+      "description": "Code-specialist · strong mid-tier coding model",
+      "arch": { "paramsB": 14.8, "bpw": 4.2, "layers": 48, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-32B-Instruct-4bit", "displayName": "Qwen 2.5 Coder 32B", "size": "~18 GB",
+      "description": "Code-specialist · near GPT-4o on coding benchmarks",
+      "arch": { "paramsB": 32.5, "bpw": 4.2, "layers": 64, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
+    },
+    {
+      "id": "mlx-community/Qwen3-Coder-30B-A3B-Instruct-4bit", "displayName": "Qwen 3 Coder 30B", "size": "~18 GB",
+      "description": "Code MoE · 3B active · 256K context · agentic",
+      "arch": { "paramsB": 30.5, "bpw": 4.2, "layers": 48, "kvHeads": 4, "headDim": 128, "hiddenDim": 2048 }
+    },
+    {
+      "id": "mlx-community/Kimi-Dev-72B-4bit", "displayName": "Kimi Dev 72B", "size": "~40 GB",
+      "description": "Moonshot AI · top-tier coding model",
+      "arch": { "paramsB": 72.0, "bpw": 4.2, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 8192 }
+    }
+  ]
+}
