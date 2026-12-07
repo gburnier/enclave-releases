@@ -28,6 +28,11 @@
       "arch": { "paramsB": 56.8, "bpw": 5.21, "layers": 40, "kvHeads": 2, "headDim": 256, "hiddenDim": 2048 }
     },
     {
+      "id": "inkling-2-mini:26b-a5b", "displayName": "Inkling 2 Mini 26B-A5B", "size": "~19 GB",
+      "description": "MoE · 5.4B active · vision · 1M context",
+      "arch": { "paramsB": 26.39, "bpw": 5.77, "layers": 48, "kvHeads": 8, "headDim": 128, "hiddenDim": 2304 }
+    },
+    {
       "id": "qwen3:0.6b", "displayName": "Qwen 3 0.6B", "size": "~0.5 GB",
       "description": "Smallest Qwen3 · ultra-fast with thinking mode",
       "arch": { "paramsB": 0.6, "bpw": 4.85, "layers": 28, "kvHeads": 8, "headDim": 64, "hiddenDim": 1024 }
@@ -171,6 +176,16 @@
       "id": "qwen3-coder:30b", "displayName": "Qwen 3 Coder 30B", "size": "~19 GB",
       "description": "Code MoE · 3B active · 256K context · agentic",
       "arch": { "paramsB": 30.5, "bpw": 4.85, "layers": 48, "kvHeads": 4, "headDim": 128, "hiddenDim": 2048 }
+    },
+    {
+      "id": "flint-1.1:40b-a2b", "displayName": "Flint 1.1 40B-A2B", "size": "~24 GB",
+      "description": "MoE · 2.5B active · built for coding agents",
+      "arch": { "paramsB": 39.79, "bpw": 4.86, "layers": 49, "kvHeads": 4, "headDim": 128, "hiddenDim": 2048 }
+    },
+    {
+      "id": "ripple-preview:65b", "displayName": "Ripple 65B Preview", "size": "~39 GB",
+      "description": "Dense 65B · agentic coding · 2M context",
+      "arch": { "paramsB": 64.78, "bpw": 4.79, "layers": 80, "kvHeads": 8, "headDim": 128, "hiddenDim": 5120 }
     },
     {
       "id": "kimi-dev-72b", "displayName": "Kimi Dev 72B", "size": "~44 GB",
